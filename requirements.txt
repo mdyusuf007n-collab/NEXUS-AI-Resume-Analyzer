@@ -1,0 +1,8 @@
+
+streamlit
+pymupdf
+groq
+python-dotenv
+scikit-learn
+pandas
+plotly
