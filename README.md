@@ -1,3 +1,5 @@
+**Live App:** [Open NEXUS-AI](https://nexus-ai-resume-analyzer-fjmgwh2gt2gwcf2wvp5bkh.streamlit.app/)
+
 # 🚀 NEXUS AI – AI Resume Analyzer
 
 An AI-powered Resume Analyzer that uses Large Language Models (LLMs) to analyze resumes, identify candidate skills, evaluate strengths and weaknesses, and provide improvement suggestions based on a given job description.
